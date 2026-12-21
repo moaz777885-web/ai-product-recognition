@@ -1,4 +1,4 @@
-\# AI Product Recognition
+# AI Product Recognition
 
 
 
@@ -8,19 +8,18 @@ YOLOv8 classification model (transfer learning) and OpenCV.
 
 
 
-\## Version history
+## Version history
 
 
+### v1: baseline
 
-\### v1: baseline
+- 12 classes: 11 products + background
 
-\- 12 classes: 11 products + background
+- About 40 training images per class
 
-\- About 40 training images per class
+- Validation accuracy: 100% (see `results/v1`)
 
-\- Validation accuracy: 100% (see `results/v1`)
-
-\- \*\*Problem:\*\* live testing showed a phone being labelled "calculator".
+- \*\*Problem:\*\* live testing showed a phone being labelled "calculator".
 
 &#x20; The 100% score was misleading. Frames captured in a burst are almost
 
@@ -28,7 +27,7 @@ YOLOv8 classification model (transfer learning) and OpenCV.
 
 
 
-\## How to run
+## How to run
 
 ```bash
 
