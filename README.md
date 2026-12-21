@@ -19,7 +19,7 @@ YOLOv8 classification model (transfer learning) and OpenCV.
 
 - Validation accuracy: 100% (see `results/v1`)
 
-- \*\*Problem:\*\* live testing showed a phone being labelled "calculator".
+- *Problem:* live testing showed a phone being labelled "calculator".
 
 &#x20; The 100% score was misleading. Frames captured in a burst are almost
 
