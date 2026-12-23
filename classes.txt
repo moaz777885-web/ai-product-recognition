@@ -1,0 +1,13 @@
+bottle
+phone
+pen
+book
+cup
+headphones
+keys
+charger
+toothpaste
+calculator
+backpack
+watch
+background

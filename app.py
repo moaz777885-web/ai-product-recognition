@@ -2,7 +2,7 @@ import cv2
 from collections import deque, Counter
 from ultralytics import YOLO
 
-model = YOLO(r"models\v1.pt")
+model = YOLO(r"models\v3.pt")
 cap = cv2.VideoCapture(0)
 history = deque(maxlen=8)
 

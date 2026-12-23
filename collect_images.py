@@ -4,7 +4,7 @@ import cv2, os, time
 with open("classes.txt") as f:
     classes = [line.strip() for line in f if line.strip()]
 
-TARGET = 100        # images per class for today
+TARGET = 150        # images per class for today
 INTERVAL = 0.6     # seconds between automatic saves
 
 # Make a folder for each class and count what already exists
