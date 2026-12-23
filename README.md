@@ -6,9 +6,15 @@ YOLOv8 classification model (transfer learning) and OpenCV.
 ## Version history
 
 ### v3: targeted data for weak classes
+- ### v3: targeted data for weak classes
 - Added more photos for the weakest classes in v2: `pen`, `background`, `keys`
-- Result: `pen` (fill in), `background` (fill in), `keys` (fill in)
-  (v2 scores were 0.60, 0.65, 0.85; see `results/v3`)
+- Results (see `results/v3`):
+  - `keys` 0.85 → 1.00
+  - `pen` 0.60 → 0.77
+  - `background` 0.65 → 0.70
+  - `phone` 0.90 → 1.00 (no more calculator confusion)
+- New weak spots found: `headphones` dropped 0.90 → 0.77 (confused with `charger`),
+  and `background` is still sometimes predicted as `watch`
 
 ### v2: honest evaluation and more variety
 - 13 classes: 12 products (`mouse` removed, `watch` added) + background
